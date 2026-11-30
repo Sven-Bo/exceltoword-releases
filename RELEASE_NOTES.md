@@ -1,3 +1,9 @@
+# ExcelToWord Add-in 1.0.1 (Nov 30, 2026)
+
+- Fixed: Excel could close at startup when another Excel add-in built on modern .NET was loaded first.
+
+Save your work, close Excel, and run **ExcelToWord-Setup.exe**. It updates your installation and keeps your settings and license.
+
 # ExcelToWord Add-in 1.0.0 (Nov 30, 2026)
 
 First release of ExcelToWord as a Windows Excel add-in.

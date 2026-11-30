@@ -1,4 +1,4 @@
-# ExcelToWord Add-in 1.0.0
+# ExcelToWord Add-in 1.0.1
 
 Create one Word document (or PDF) per row of an Excel table, from your own Word template. ExcelToWord adds a ribbon tab to desktop Excel and works with any ordinary `.xlsx` workbook. No macros.
 

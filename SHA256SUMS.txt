@@ -1,3 +1,3 @@
-c57a141d436bd0d252e983857ee548c735c1099b93fabbcc8d3fb50c9e653d59  ExcelToWord-1.0.0-Portable.zip
-c9ca48737ed806115eceac64920996a3682bebd88f0439d46a87de66fbc50150  ExcelToWord-1.0.0-Setup.exe
-c9ca48737ed806115eceac64920996a3682bebd88f0439d46a87de66fbc50150  ExcelToWord-Setup.exe
+c2f9996c52eca0c4b6d40dc173221a4dadfe9cceef9f61e317e8c08533b00d17  ExcelToWord-1.0.1-Portable.zip
+9238a83049adfaa621ed1bae0dc7f07219b43beb704df936f5545ea12d56c715  ExcelToWord-1.0.1-Setup.exe
+9238a83049adfaa621ed1bae0dc7f07219b43beb704df936f5545ea12d56c715  ExcelToWord-Setup.exe
